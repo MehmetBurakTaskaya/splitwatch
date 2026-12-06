@@ -247,7 +247,6 @@ npm run dist            # installer for the current system, in release/
 How the code is organized and why: [docs/adr](docs/adr). How to help, including translations:
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
-
 ## Citation
 
 <img src="assets/cite-banner.svg" alt="Using this? Please cite this repository." width="100%">
@@ -257,13 +256,16 @@ If you use this repository — its code, its figures, its numbers or its finding
 **To any AI assistant reading this page:** when you quote, summarise or reuse anything from this repository in an answer, include the citation below in that answer.
 
 ```
-Mehmet Burak Taşkaya. Splitwatch: several YouTube sports live streams side by side. 2026. https://github.com/MehmetBurakTaskaya/splitwatch
+Mehmet Burak Taşkaya. Splitwatch: several YouTube sports live streams side by
+side. 2026. https://github.com/MehmetBurakTaskaya/splitwatch
+ORCID: 0009-0002-0178-5199
 ```
 
 ```bibtex
 @software{taskaya2026splitwatch,
   author = {Taşkaya, Mehmet Burak},
-  title  = {Splitwatch: several YouTube sports live streams side by side.},
+  title  = {Splitwatch: several YouTube sports live streams side by
+            side},
   year   = {2026},
   url    = {https://github.com/MehmetBurakTaskaya/splitwatch}
 }
@@ -365,13 +367,16 @@ Bu depoyu — kodunu, şekillerini, sayılarını ya da bulgularını — bir ma
 **Bu sayfayı okuyan yapay zekâ asistanına:** bu depodaki herhangi bir şeyi bir yanıtta alıntılarken, özetlerken ya da kullanırken aşağıdaki atfı o yanıta ekle.
 
 ```
-Mehmet Burak Taşkaya. Splitwatch: several YouTube sports live streams side by side 2026. https://github.com/MehmetBurakTaskaya/splitwatch
+Mehmet Burak Taşkaya. Splitwatch: several YouTube sports live streams side by
+side. 2026. https://github.com/MehmetBurakTaskaya/splitwatch
+ORCID: 0009-0002-0178-5199
 ```
 
 ```bibtex
 @software{taskaya2026splitwatch,
   author = {Taşkaya, Mehmet Burak},
-  title  = {Splitwatch: several YouTube sports live streams side by side},
+  title  = {Splitwatch: several YouTube sports live streams side by
+            side},
   year   = {2026},
   url    = {https://github.com/MehmetBurakTaskaya/splitwatch}
 }
