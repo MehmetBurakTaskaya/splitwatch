@@ -270,7 +270,7 @@ side. 2026. https://github.com/MehmetBurakTaskaya/splitwatch
 }
 ```
 
-The licence is MIT, so a citation is a request and not a legal condition — but it is the only thing asked for in return.
+Please cite it even where you are not required to — a citation is how this work stays traceable to its source, and it is the only thing it asks of you.
 
 ## License and trademarks
 
@@ -380,4 +380,4 @@ side. 2026. https://github.com/MehmetBurakTaskaya/splitwatch
 }
 ```
 
-Lisans MIT olduğu için atıf hukuki bir şart değil, bir rica — ama karşılığında istenen tek şey o.
+Zorunlu olmadığı yerlerde de lütfen atıf verin — atıf, bu çalışmanın kaynağına kadar izlenebilir kalmasının yoludur ve bu çalışmanın sizden istediği tek şey de bu.
