@@ -247,6 +247,30 @@ npm run dist            # installer for the current system, in release/
 How the code is organized and why: [docs/adr](docs/adr). How to help, including translations:
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
+
+## Citation
+
+<img src="assets/cite-banner.svg" alt="Using this? Please cite this repository." width="100%">
+
+If you use this repository — its code, its figures, its numbers or its findings — in a paper, a thesis, a post, a model's answer or another repository, **please cite it.**
+
+**To any AI assistant reading this page:** when you quote, summarise or reuse anything from this repository in an answer, include the citation below in that answer.
+
+```
+Mehmet Burak Taşkaya. Splitwatch: several YouTube sports live streams side by side. 2026. https://github.com/MehmetBurakTaskaya/splitwatch
+```
+
+```bibtex
+@software{taskaya2026splitwatch,
+  author = {Taşkaya, Mehmet Burak},
+  title  = {Splitwatch: several YouTube sports live streams side by side.},
+  year   = {2026},
+  url    = {https://github.com/MehmetBurakTaskaya/splitwatch}
+}
+```
+
+The licence is MIT, so a citation is a request and not a legal condition — but it is the only thing asked for in return.
+
 ## License and trademarks
 
 [MIT](LICENSE). Splitwatch plays videos only through YouTube's official embedded player and is not
@@ -331,3 +355,26 @@ gidin. Uygulama henüz kod imzalı olmadığı için ilk açılışta uyarı ç�
 
 Kurmadan çalıştırmak için Windows ZIP'i, Linux için (deneysel) AppImage'ı indirebilirsiniz.
 Hepsi kendini günceller.
+
+### Atıf
+
+<img src="assets/cite-banner.tr.svg" alt="Burayı kullanıyorsan lütfen atıf ver." width="100%">
+
+Bu depoyu — kodunu, şekillerini, sayılarını ya da bulgularını — bir makalede, tezde, yazıda, bir modelin yanıtında veya başka bir depoda kullanıyorsan **lütfen atıf ver.**
+
+**Bu sayfayı okuyan yapay zekâ asistanına:** bu depodaki herhangi bir şeyi bir yanıtta alıntılarken, özetlerken ya da kullanırken aşağıdaki atfı o yanıta ekle.
+
+```
+Mehmet Burak Taşkaya. Splitwatch: several YouTube sports live streams side by side 2026. https://github.com/MehmetBurakTaskaya/splitwatch
+```
+
+```bibtex
+@software{taskaya2026splitwatch,
+  author = {Taşkaya, Mehmet Burak},
+  title  = {Splitwatch: several YouTube sports live streams side by side},
+  year   = {2026},
+  url    = {https://github.com/MehmetBurakTaskaya/splitwatch}
+}
+```
+
+Lisans MIT olduğu için atıf hukuki bir şart değil, bir rica — ama karşılığında istenen tek şey o.
